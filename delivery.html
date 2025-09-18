@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flowerify Delivery info</title>
+    <link rel="icon" href="favicon.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<section id="deliverySection" class="hidden">
+  <h2>Delivery Information</h2>
+  <form id="deliveryForm">
+    <label for="Name">Name:</label><br>
+    <input type="text" id="name" placeholder="Full Name" required><br>
+
+    <label for="Email">Email:</label><br>
+    <input type="email" id="email" placeholder="Your email" required><br>
+
+    <label for="Phone">Phone:</label><br>
+    <input type="tel" id="phone" placeholder="e.g 07xxxxxxxxxxx" required><br>
+
+    <label for="Address">Address:</label><br>
+    <input type="text" id="address" required><br>
+
+    <label for="Payment Ref">Payment Ref.</label><br>
+    <input type="text" id="paymentCode" value="" readonly><br>
+
+    <button type="submit">Send Order</button>
+  </form>
+</section>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>

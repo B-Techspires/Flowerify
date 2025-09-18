@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flowerify</title>
+    <link rel="icon" href="favicon.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <!-- Hamburger Menu -->
+  <div class="menu-toggle" id="menu-toggle">
+    ☰
+  </div>
+
+  <div class="logo">Flowerify</div>
+
+  <ul class="nav-links" id="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="/#shop">Shop</a></li>
+    <li><a href="/#Gallery">Gallery</a></li>
+    <li><a href="/#About">About</a></li>
+  </ul>
+
+  <div class="nav-actions">
+    <input type="text" placeholder="Search...">
+    <div class="carticon" id="cart-icon" data-count="0">
+      <img src="shopping-cart.png" alt="cart" width="30">
+    </div>
+  </div>
+</nav>
+    
+     <!--CART CONTAINER-->
+    <div class="cart-container">
+        <h1>Your shopping cart</h1>
+        <div id="cartItems"></div>
+        <div class="cart-total" id="totalAmount"></div>
+        <button class="submitBtn" id="submitOrderBtn" onclick="proccedToPayment()">submit order</button>
+    </div>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>

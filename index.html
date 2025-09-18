@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flowerify</title>
+    <link rel="icon" href="favicon.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <!-- Hamburger Menu -->
+  <div class="menu-toggle" id="menu-toggle">
+    ☰
+  </div>
+
+  <div class="logo">Flowerify</div>
+
+  <ul class="nav-links" id="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="/#shop">Shop</a></li>
+    <li><a href="/#Gallery">Gallery</a></li>
+    <li><a href="/#About">About</a></li>
+  </ul>
+
+  <div class="nav-actions">
+    <input type="text" placeholder="Search...">
+    <div class="carticon" id="cart-icon" data-count="0">
+      <img src="shopping-cart.png" alt="cart" width="30">
+    </div>
+  </div>
+</nav>
+
+
+<div id="customAlert">
+  <div class="alert-box">
+    <h4 id="alertMessage">Message here</h4>
+    <button onclick="closeAlert()">OK</button>
+  </div>
+</div>
+
+
+    <section class="introduction">
+  <div class="intro-content">
+    <h1>Happiness<br>Blooms from<br>Within</h1>
+     <p>Brighten every occasion with the timeless beauty of fresh flowers. At Flowerify, we handpick stunning bouquets and unique floral arrangements that speak from the heart. Whether it’s love, celebration, or simply a moment of joy, our blooms are crafted to make every memory unforgettable. Surprise your loved ones today with the gift of nature’s elegance.</p>
+     <a href="/#shop"><button>Order Now</button></a>
+  </div>
+  <div class="intro-image">
+    <img src="bouquet-2.png" alt="Bouquet of flowers">
+  </div>
+</section>
+
+
+
+    <section class="products" id="shop">
+  <div class="intro-products">
+    <h3>Featured Products</h3>
+    <button>View All</button>
+  </div>
+
+  <div class="products-content">
+    <div class="content-products">
+      <span class="sale-badge">-15%</span>
+      <img src="flower-9.png" alt="Red Roses">
+      <h4>Peony Bouquet</h4>
+      <data value="1499.00">Ksh.1499.00</data>
+      <del>Ksh.1599.00</del>
+      <button>Buy</button>
+    </div>
+
+    <div class="content-products">
+      <span class="sale-badge">-15%</span>
+      <img src="flower-10.png" alt="Red Roses">
+      <h4>Luxury Money Bouquet</h4>
+      <data value="2499.00">Ksh.2499.00</data>
+      <del>Ksh.2999.00</del>
+      <button>Buy</button>
+    </div>
+
+    <div class="content-products">
+      <span class="sale-badge">-15%</span>
+      <img src="flower-12.png" alt="Red Roses">
+      <h4>Sympathy Bouquet</h4>
+      <data value="3499.00">Ksh.3499.00</data>
+      <del>Ksh.3999.00</del>
+      <button>Buy</button>
+    </div>
+
+    <div class="content-products">
+      <span class="sale-badge">-15%</span>
+      <img src="flower-21.png" alt="Red Roses">
+      <h4>Daisy Bouquet</h4>
+      <data value="4499.00">Ksh.4499.00</data>
+      <del>ksh.4999.00</del>
+      <button>Buy</button>
+    </div>
+  </div>
+</section>
+
+
+    <section class="banner">
+       <div class="banner-content">
+          <h2>Get 50% off During Valentine</h2>
+       </div>
+    </section>
+
+
+    <section class="Gallery" id="Gallery">
+  <div class="intro-Gallery">
+    <h3>Featured Photos</h3>
+    <button id="viewAllBtn">View All</button>
+  </div>
+
+  <div class="Gallery-content">
+    <div class="content-Gallery">
+      <img src="flower-2.png" alt="">
+    </div>
+    <div class="content-Gallery">
+      <img src="flower-4.png" alt="">
+    </div>
+    <div class="content-Gallery">
+      <img src="flower-6.png" alt="">
+    </div>
+    <div class="content-Gallery">
+      <img src="flower-16.png" alt="">
+    </div>
+  </div>
+</section>
+
+
+
+
+    <section class="description">
+       <img src="bouquet-5.jpg" alt="" width="300">
+       <div class="description-content">
+        <h3>🌸 The Flowerify Promises</h3>
+        <p>At Flowerify, we don’t just deliver flowers — we deliver emotions wrapped in petals. Every bouquet is thoughtfully crafted by expert florists who understand the language of blooms. From sourcing the freshest roses, lilies, and tulips to arranging them with care, we ensure each creation arrives bursting with beauty, fragrance, and meaning. When you choose us, you’re choosing more than flowers; you’re choosing unforgettable memories delivered straight to your doorstep.</p>
+      <p>From the radiant charm of roses and the graceful elegance of lilies to the cheerful freshness of tulips and seasonal blossoms, we handpick only the finest, farm-fresh flowers. Each stem is chosen with love and arranged with precision, ensuring your bouquet arrives vibrant, fragrant, and full of life. Whether it’s a romantic surprise, a heartfelt thank-you, or a simple gesture of kindness, our creations go beyond beauty — they capture emotions that words alone cannot express.</p> 
+      </div>
+    </section>
+
+      <section class="banner2">
+       <div class="banner2-content">
+          <h2>surprise Your loved ones Today</h2>
+          <a href="/#shop"><button>Buy Now</button></a>
+       </div>
+    </section>
+
+    <section class="description2" id="About">
+       <div class="description2-content">
+        <h3>🎁 Moments That Bloom Forever</h3>
+        <p>Life’s most cherished moments deserve something extraordinary. Whether you’re surprising someone special, brightening a room, or celebrating milestones like birthdays, weddings, or anniversaries, our handpicked arrangements are designed to make every occasion feel timeless. With same-day delivery, personalized notes, and unique bouquet options, Flowerify helps you turn simple gestures into memories that bloom forever.</p>
+       </div>
+              <img src="flower-11.jpg" alt="" width="450">
+    </section>
+
+    
+    <section class="products">
+        <div class="intro-products">
+      <h3>Featured Products</h3>
+      <button>View All</button>
+      </div>
+      <div class="products-content">
+        <div class="content-products">
+            <img src="flower-9.png" alt="" width="250">
+            <h4>Peony Bouquet</h4>
+            <data value="1499.00">Ksh.1499.00</data>
+            <del>Ksh.1599.00</del>
+            <button>Buy</button>
+        </div>
+
+        <div class="content-products">
+            <img src="flower-10.png" alt="" width="300">
+            <h4>Luxury Money Bouquet</h4>
+           <data value="2499.00">Ksh.2499.00</data>
+           <del>Ksh.2999.00</del>
+            <button>Buy</button>
+        </div>
+
+        <div class="content-products">
+            <img src="flower-12.png" alt="" width="350">
+            <h4>Sympathy Bouquet</h4>
+            <data value="3499.00">Ksh.3499.00</data>
+            <del>Ksh.3999.00</del>
+            <button>Buy</button>
+        </div>
+
+        <div class="content-products">
+            <img src="flower-21.png" alt="" width="300">
+            <h4>Daisy Bouquet</h4>
+            <data value="4499.00">Ksh.4499.00</data>
+            <del>ksh.4999.00</del>
+            <button>Buy</button>
+        </div>
+      </div>
+    </section>
+
+        <section class="footer">
+            <hr>
+       <div class="footer-content">
+         <div class="content-footer">
+            <h4>Flowerify</h4>
+            <p>Where Blooms Become Memories</p>
+         </div>
+         <div class="content-footer">
+            <h4>Quick links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="/#shop">Shop</a></li>
+                <li><a href="/#About">About</a></li>
+                <li><a href="/#Gallery">Gallery</a></li>
+            </ul>
+         </div>
+         <div class="content-footer">
+            <h4>contacts</h4>
+            <p>Tel:+(123)-456-789</p>
+            <p>Email: info@gmail.com</p>
+         </div>
+       </div>
+       <hr>
+       <p>&copy;All Rights Reserved.2025</p>
+    </section>
+
+
+
+    <script src="popup.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

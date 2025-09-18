@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment page</title>
+    <link rel="icon" href="favicon.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+     <section class="hidden" id="paymentPage">
+      <h2>Your Order Payment</h2>
+      <div class="payment-content">
+        <label for="phone">Enter M-Pesa Phone Number:</label><br>
+        <input type="tel" id="phone" placeholder="e.g 07xxxxxxxx"/><br>
+        <button class="payBtn" onclick="payWithPaystack()"><img src="digital-wallet.png" alt="" width="25"> Pay Now</button>
+      </div>
+      <div class="divider"> courtesy of</div>
+      <div class="courtesy-content">
+        <button class="paystackBtn"><img src="download.png" alt="" width="60"></button>
+        <button class="safaricomBtn"><img src="Safaricom-Logo.png" alt="" width="60"></button>
+      </div>
+    </section>
+
+    <script src="https://js.paystack.co/v1/inline.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
